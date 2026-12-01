@@ -3,15 +3,21 @@ Problem 1: Merge Sort, Quick Sort, and Insertion Sort
 
 Commands to run:
 python merge_sort.py inputs/small.txt
+
 python merge_sort.py inputs/medium.txt
+
 python merge_sort.py inputs/large.txt
 
 python quick_sort.py inputs/small.txt
+
 python quick_sort.py inputs/medium.txt
+
 python quick_sort.py inputs/large.txt
 
 python insertion_sort.py inputs/small.txt
+
 python insertion_sort.py inputs/medium.txt
+
 python insertion_sort.py inputs/large.txt
 
 Pivot Choice for Quick Sort:
@@ -28,7 +34,9 @@ Problem 2: LSD Radix Sort
 
 Commands to run:
 python radix_sort.py inputs/radix_small.txt
+
 python radix_sort.py inputs/radix_medium.txt
+
 python radix_sort.py inputs/radix_large.txt
 
 Radix Choice:Base 10.
@@ -42,8 +50,11 @@ Problem 3: Gale-Shapley Algorithm
 
 Commands to run:
 python gale_shapley.py inputs/marraige_ten.txt
+
 python gale_shapley.py inputs/marriage_hundred.txt
+
 python gale_shapley.py inputs/marraige_thousand.txt
+
 python gale_shapley.py inputs/badInput.txt
 
 Data Structures Used:
