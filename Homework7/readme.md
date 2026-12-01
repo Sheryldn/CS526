@@ -1,6 +1,5 @@
-====================================================================
 Problem 1: Merge Sort, Quick Sort, and Insertion Sort
-====================================================================
+
 
 Commands to run:
 python merge_sort.py inputs/small.txt
@@ -8,7 +7,7 @@ python merge_sort.py inputs/medium.txt
 python merge_sort.py inputs/large.txt
 
 python quick_sort.py inputs/small.txt
-python quick_sort.py inputs/medium.txt
+python quick_sort.py inputs/mProblem 3: Gale-Shapley Algorithmedium.txt
 python quick_sort.py inputs/large.txt
 
 python insertion_sort.py inputs/small.txt
@@ -23,9 +22,9 @@ Algorithm:
 2. Quick Sort: Picks a pivot element using the median-of-three rule and moves it to the end. During partitioning, it maintains a boundary index `i` for elements less than or equal to the pivot. As `j` scans the subarray, any element `<= pivot` is swapped to the left side of the boundary. Finally, the pivot is placed at `i + 1`, ensuring all elements to its left are `<= pivot` and all elements to its right are `> pivot`, followed by recursive calls on both partitions.
 3. Insertion Sort: Divides the array conceptually into a sorted prefix and an unsorted suffix. For each element `key` in the unsorted part, it shifts elements in the sorted prefix that are greater than `key` one position to the right, creating the correct gap to insert `key` while keeping the prefix sorted.
 
-====================================================================
+
 Problem 2: LSD Radix Sort
-====================================================================
+
 
 Commands to run:
 python radix_sort.py inputs/radix_small.txt
@@ -39,9 +38,7 @@ How Radix Sort Works & Why Stability is Required:
 LSD Radix Sort processes integers digit by digit, starting from the units place (10^0) up to the most significant digit of the maximum number. In each pass, it uses a custom Counting Sort to group numbers based on their current digit.
 Each digit pass MUST be stable so that the relative ordering established by previous digit passes is preserved when two numbers share the same digit in the current pass. For example, when sorting 21 and 25, the first pass puts 21 before 25 (since 1 < 5). In the second pass, both have the tens digit '2'; stability ensures 21 stays ahead of 25 rather than reversing their order.
 
-====================================================================
 Problem 3: Gale-Shapley Algorithm
-====================================================================
 
 Commands to run:
 python gale_shapley.py inputs/marraige_ten.txt
