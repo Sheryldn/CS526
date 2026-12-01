@@ -7,7 +7,7 @@ python merge_sort.py inputs/medium.txt
 python merge_sort.py inputs/large.txt
 
 python quick_sort.py inputs/small.txt
-python quick_sort.py inputs/mProblem 3: Gale-Shapley Algorithmedium.txt
+python quick_sort.py inputs/medium.txt
 python quick_sort.py inputs/large.txt
 
 python insertion_sort.py inputs/small.txt
